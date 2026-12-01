@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classes – S.S.H.N. Hr. Sec. School, Muhavur</title>
+  <meta name="description" content="Explore the classes offered at our school, curricula, and learning outcomes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🏫 <span>S.S.H.N. Hr. Sec. School, Muhavur</span></a>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="classes.html" class="nav-link active">Classes</a></li>
+        <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+        <li><a href="teachers.html" class="nav-link">Teachers</a></li>
+        <li><a href="activities.html" class="nav-link">Activities</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </nav>
+  </header>
+
+  <section class="hero" style="background: url('assets/classes_banner.png') center/cover; min-height: 60vh; color:#fff;">
+    <div class="hero-content container text-center">
+      <h1 class="hero-title animate-fade">Classes</h1>
+      <p class="hero-subtitle">Explore our diverse courses</p>
+    </div>
+  </section>
+
+  <section class="container mt-4" id="class-list">
+    <h2 class="section-title">பாடநெறி பட்டியல்</h2>
+    <div class="grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;">
+      <div class="card animate-fade animatable">
+        <img src="assets/class_primary.png" alt="Primary Classes" loading="lazy" class="card-img" style="width:100%;height:auto;margin-bottom:0.5rem;" />
+        <h3>முதுநிலை (Class 1‑5)</h3>
+        <p>அடிப்படை கணிதம், தமிழ், ஆங்கிலம், அறிவியல்.</p>
+      </div>
+      <div class="card animate-fade animatable">
+        <img src="assets/class_secondary.png" alt="Secondary Classes" loading="lazy" class="card-img" style="width:100%;height:auto;margin-bottom:0.5rem;" />
+        <h3>இரண்டாம் நிலை (Class 6‑10)</h3>
+        <p>விரிவான பாடத்திட்டம், தேர்வு தயாரிப்பு, கூடுதல் நடவடிக்கைகள்.</p>
+      </div>
+      <div class="card animate-fade animatable">
+        <img src="assets/class_higher.png" alt="Higher Classes" loading="lazy" class="card-img" style="width:100%;height:auto;margin-bottom:0.5rem;" />
+        <h3>பிந்தைய (Class 11‑12)</h3>
+        <p>வழிகாட்டப்பட்ட STEM பாடங்கள், கல்லூரி தயாரிப்பு, நடைமுறைத் திட்டங்கள்.</p>
+      </div>
+      <div class="card animate-fade animatable">
+        <img src="assets/class_higher.png" alt="Higher Classes" loading="lazy" class="card-img" style="width:100%;height:auto;margin-bottom:0.5rem;" />
+        <h3>இளங்கலை/முன்னிலைப் பாடநெறிகள்</h3>
+        <p>தன்னார்வப் பயிற்சிகள், போட்டி தயாரிப்பு, ஆய்வு விருதுகள்.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer container" id="footer">
+    <p>© 2026 S.S.H.N. Hr. Sec. School, Muhavur. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="privacy.html">தனியுரிமை கொள்கை</a>
+      <a href="terms.html">நிபந்தனைகள்</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facilities – சிறப்புமிக்க பள்ளி</title>
+  <meta name="description" content="Explore the modern facilities and infrastructure of our school.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🏫 <span>சிறப்புமிக்க பள்ளி</span></a>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html" class="nav-link">முகப்பு</a></li>
+        <li><a href="about.html" class="nav-link">எங்களை பற்றி</a></li>
+        <li><a href="classes.html" class="nav-link">வகுப்புகள்</a></li>
+        <li><a href="facilities.html" class="nav-link active">வசதிகள்</a></li>
+        <li><a href="teachers.html" class="nav-link">ஆசிரியர்கள்</a></li>
+        <li><a href="activities.html" class="nav-link">நிகழ்வுகள்</a></li>
+        <li><a href="gallery.html" class="nav-link">கையேடு</a></li>
+        <li><a href="contact.html" class="nav-link">தொடர்பு</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </nav>
+  </header>
+
+  <section class="hero" style="background: url('assets/facility_photo.png') center/cover; min-height: 60vh; color:#fff;">
+    <div class="hero-content container text-center">
+      <h1 class="hero-title">வசதிகள்</h1>
+      <p class="hero-subtitle">நவீன வளாகம், பரவலான வளங்கள்</p>
+    </div>
+  </section>
+
+  <section class="container mt-4" id="facilities">
+    <h2 class="section-title">எங்கள் வசதிகள்</h2>
+    <div class="grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;">
+      <div class="card">
+        <h3>லேப் &amp; ICT மையம்</h3>
+        <p>நவீன கணினி ஆய்வகம், 3D பிரிண்டர், ரோபோட் வேலைநிலைகள்.</p>
+      </div>
+      <div class="card">
+        <h3>விளையாட்டு மைதானம்</h3>
+        <p>கிரீட்ஸ், பாஸ்கெட்ட்பால், விளையாட்டு உபகரணங்கள், நடைபயிற்சி வழிகள்.</p>
+      </div>
+      <div class="card">
+        <h3>கலை &amp; இசை அறை</h3>
+        <p>நவீன இசைக்கருவிகள், வரையறை ஸ்டுடியோக்கள், டிஜிட்டல் இசை தயாரிப்பு.</p>
+      </div>
+      <div class="card">
+        <h3>நூலகம்</h3>
+        <p>தானியக்க புத்தக மேலாண்மை, வாசிப்பு இடங்கள், டிஜிட்டல் வளங்கள்.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer container" id="footer">
+    <p>© 2026 சிறப்புமிக்க பள்ளி. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+    <nav class="footer-nav">
+      <a href="privacy.html">தனியுரிமை கொள்கை</a>
+      <a href="terms.html">நிபந்தனைகள்</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
